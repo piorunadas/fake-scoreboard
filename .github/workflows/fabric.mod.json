@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "mirage",
+  "version": "1.0.0",
+  "name": "Mirage",
+  "description": "Fake FPS, name protect and text replacement on your screen only.",
+  "environment": "client",
+  "mixins": ["mirage.mixins.json"],
+  "entrypoints": { "client": ["pl.mirage.Mirage"] },
+  "depends": { "minecraft": "1.21.11", "fabricloader": ">=0.18.1", "fabric-api": "*" }
+}

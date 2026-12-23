@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "pl.mirage.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": ["FpsMixin", "TextMixin"],
+  "injectors": { "defaultRequire": 1 }
+}
